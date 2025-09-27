@@ -1,0 +1,2261 @@
+Name: Tags
+Type: FolderType
+Children:
+- Name: _IO_EM_DO_00
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_00"
+- Name: _IO_EM_DO_01
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_01"
+- Name: _IO_EM_DO_02
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_02"
+- Name: _IO_EM_DO_03
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_03"
+- Name: _IO_EM_DO_04
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_04"
+- Name: _IO_EM_DO_05
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_05"
+- Name: _IO_EM_DO_06
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_06"
+- Name: _IO_EM_DO_07
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_07"
+- Name: _IO_EM_DO_08
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_08"
+- Name: _IO_EM_DO_09
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DO_09"
+- Name: _IO_EM_DI_00
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_00"
+- Name: _IO_EM_DI_01
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_01"
+- Name: _IO_EM_DI_02
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_02"
+- Name: _IO_EM_DI_03
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_03"
+- Name: _IO_EM_DI_04
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_04"
+- Name: _IO_EM_DI_05
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_05"
+- Name: _IO_EM_DI_06
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_06"
+- Name: _IO_EM_DI_07
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_07"
+- Name: _IO_EM_DI_08
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_08"
+- Name: _IO_EM_DI_09
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_09"
+- Name: _IO_EM_DI_10
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_10"
+- Name: _IO_EM_DI_11
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_11"
+- Name: _IO_EM_DI_12
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_12"
+- Name: _IO_EM_DI_13
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_EM_DI_13"
+- Name: btn_bomDN
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_bomDN"
+- Name: alarm_danNgung_quat1
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_danNgung_quat1"
+- Name: alarm_danNgung_quat2
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_danNgung_quat2"
+- Name: alarm_danNgung_quat3
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_danNgung_quat3"
+- Name: alarm_danNgung_quat4
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_danNgung_quat4"
+- Name: HMI_danNgung_quat1
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_danNgung_quat1"
+- Name: HMI_danNgung_quat2
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_danNgung_quat2"
+- Name: HMI_danNgung_quat3
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_danNgung_quat3"
+- Name: HMI_danNgung_quat4
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_danNgung_quat4"
+- Name: btn_quatDN
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_quatDN"
+- Name: alarm_danNgung_bom
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_danNgung_bom"
+- Name: alarm_danNgung_matApBom
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_danNgung_matApBom"
+- Name: btn_capDich1_BTA
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_capDich1_BTA"
+- Name: btn_capDich2_BTA
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_capDich2_BTA"
+- Name: HMI_danNgung_bom
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_danNgung_bom"
+- Name: alarm_BTA_phaoCao
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_BTA_phaoCao"
+- Name: alarm_BTA_phaoThap
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_BTA_phaoThap"
+- Name: btn_bomDich1_BTA
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_bomDich1_BTA"
+- Name: alarm_BTA_bomDich1
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_BTA_bomDich1"
+- Name: btn_bomDich2_BTA
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_bomDich2_BTA"
+- Name: alarm_BTA_bomDich2
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_BTA_bomDich2"
+- Name: HMI_BTA_bomDich1
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_BTA_bomDich1"
+- Name: HMI_BTA_bomDich2
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_BTA_bomDich2"
+- Name: alarm_BTA_matApBomDich1
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_BTA_matApBomDich1"
+- Name: btnRTCEnable
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btnRTCEnable"
+- Name: caiRealTime
+  Type: RTC
+  DataType: RTC
+  Children:
+  - Name: Year
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "caiRealTime.Year"
+  - Name: Month
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "caiRealTime.Month"
+  - Name: Day
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "caiRealTime.Day"
+  - Name: Hours
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "caiRealTime.Hours"
+  - Name: Minutes
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "caiRealTime.Minutes"
+  - Name: Seconds
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "caiRealTime.Seconds"
+  - Name: DayOfWeek
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "caiRealTime.DayOfWeek"
+- Name: ngayGio
+  Type: RTC
+  DataType: RTC
+  Children:
+  - Name: Year
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "ngayGio.Year"
+  - Name: Month
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "ngayGio.Month"
+  - Name: Day
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "ngayGio.Day"
+  - Name: Hours
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "ngayGio.Hours"
+  - Name: Minutes
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "ngayGio.Minutes"
+  - Name: Seconds
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "ngayGio.Seconds"
+  - Name: DayOfWeek
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "ngayGio.DayOfWeek"
+- Name: dan1
+  Type: tagDanLanh
+  DataType: tagDanLanh
+  Children:
+  - Name: buttonAuto
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.buttonAuto"
+  - Name: phutXaDa
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.phutXaDa"
+  - Name: gio1
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.gio1"
+  - Name: gio2
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.gio2"
+  - Name: gio3
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.gio3"
+  - Name: gio4
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.gio4"
+  - Name: gio5
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.gio5"
+  - Name: manICLX
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.manICLX"
+  - Name: manCapDich
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.manCapDich"
+  - Name: manQuat
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.manQuat"
+  - Name: manXaDa
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.manXaDa"
+  - Name: buNhietDo
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan1.buNhietDo"
+- Name: khoLanh
+  Type: tagKho
+  DataType: tagKho
+  Children:
+  - Name: delayOffICLX
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.delayOffICLX"
+  - Name: delayOffQuat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.delayOffQuat"
+  - Name: delayOnXaDa
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.delayOnXaDa"
+  - Name: thoiGianXaDa
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.thoiGianXaDa"
+  - Name: nhietDoDLOffXaDa
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.nhietDoDLOffXaDa"
+  - Name: delayOnICLX
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.delayOnICLX"
+  - Name: delayOnCD
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.delayOnCD"
+  - Name: delayOnQuat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.delayOnQuat"
+  - Name: nhietDoDLOnQuat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "khoLanh.nhietDoDLOnQuat"
+- Name: HMI_kho_dl1_ICLX
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl1_ICLX"
+- Name: HMI_kho_dl1_capDich
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl1_capDich"
+- Name: HMI_kho_dl1_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl1_quat"
+- Name: HMI_kho_dl1_xaDa
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl1_xaDa"
+- Name: HMI_kho_dl1_nhietDo
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl1_nhietDo"
+- Name: alarm_kho_dl1
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_kho_dl1"
+- Name: dan2
+  Type: tagDanLanh
+  DataType: tagDanLanh
+  Children:
+  - Name: buttonAuto
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.buttonAuto"
+  - Name: phutXaDa
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.phutXaDa"
+  - Name: gio1
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.gio1"
+  - Name: gio2
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.gio2"
+  - Name: gio3
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.gio3"
+  - Name: gio4
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.gio4"
+  - Name: gio5
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.gio5"
+  - Name: manICLX
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.manICLX"
+  - Name: manCapDich
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.manCapDich"
+  - Name: manQuat
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.manQuat"
+  - Name: manXaDa
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.manXaDa"
+  - Name: buNhietDo
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan2.buNhietDo"
+- Name: HMI_kho_dl2_ICLX
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl2_ICLX"
+- Name: HMI_kho_dl2_capDich
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl2_capDich"
+- Name: HMI_kho_dl2_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl2_quat"
+- Name: HMI_kho_dl2_xaDa
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl2_xaDa"
+- Name: HMI_kho_dl2_nhietDo
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl2_nhietDo"
+- Name: alarm_kho_dl2
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_kho_dl2"
+- Name: dan3
+  Type: tagDanLanh
+  DataType: tagDanLanh
+  Children:
+  - Name: buttonAuto
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.buttonAuto"
+  - Name: phutXaDa
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.phutXaDa"
+  - Name: gio1
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.gio1"
+  - Name: gio2
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.gio2"
+  - Name: gio3
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.gio3"
+  - Name: gio4
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.gio4"
+  - Name: gio5
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.gio5"
+  - Name: manICLX
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.manICLX"
+  - Name: manCapDich
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.manCapDich"
+  - Name: manQuat
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.manQuat"
+  - Name: manXaDa
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.manXaDa"
+  - Name: buNhietDo
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan3.buNhietDo"
+- Name: dan4
+  Type: tagDanLanh
+  DataType: tagDanLanh
+  Children:
+  - Name: buttonAuto
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.buttonAuto"
+  - Name: phutXaDa
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.phutXaDa"
+  - Name: gio1
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.gio1"
+  - Name: gio2
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.gio2"
+  - Name: gio3
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.gio3"
+  - Name: gio4
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.gio4"
+  - Name: gio5
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.gio5"
+  - Name: manICLX
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.manICLX"
+  - Name: manCapDich
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.manCapDich"
+  - Name: manQuat
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.manQuat"
+  - Name: manXaDa
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.manXaDa"
+  - Name: buNhietDo
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "dan4.buNhietDo"
+- Name: HMI_kho_dl3_ICLX
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl3_ICLX"
+- Name: HMI_kho_dl3_capDich
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl3_capDich"
+- Name: HMI_kho_dl3_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl3_quat"
+- Name: HMI_kho_dl3_xaDa
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl3_xaDa"
+- Name: HMI_kho_dl3_nhietDo
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl3_nhietDo"
+- Name: alarm_kho_dl3
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_kho_dl3"
+- Name: HMI_kho_dl4_ICLX
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl4_ICLX"
+- Name: HMI_kho_dl4_capDich
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl4_capDich"
+- Name: HMI_kho_dl4_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl4_quat"
+- Name: HMI_kho_dl4_xaDa
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl4_xaDa"
+- Name: HMI_kho_dl4_nhietDo
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_dl4_nhietDo"
+- Name: alarm_kho_dl4
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_kho_dl4"
+- Name: btn_capDich_phongXuatHang
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_capDich_phongXuatHang"
+- Name: btn_quat_phongXuatHang
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_quat_phongXuatHang"
+- Name: HMI_BTA_capDich1
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_BTA_capDich1"
+- Name: HMI_BTA_capDich2
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_BTA_capDich2"
+- Name: buNhietDo_phongXH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "buNhietDo_phongXH"
+- Name: HMI_nhietDoPhongXH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_nhietDoPhongXH"
+- Name: setNhietDoCapDich_phongXH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "setNhietDoCapDich_phongXH"
+- Name: setNhietDoNgungCapDich_phongXH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "setNhietDoNgungCapDich_phongXH"
+- Name: alarm_xuatHang_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_xuatHang_quat"
+- Name: btn_capDich_phongNhapHang
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_capDich_phongNhapHang"
+- Name: btn_quat_phongNhapHang
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "btn_quat_phongNhapHang"
+- Name: buNhietDo_phongNH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "buNhietDo_phongNH"
+- Name: HMI_nhietDoPhongNH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_nhietDoPhongNH"
+- Name: setNhietDoCapDich_phongNH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "setNhietDoCapDich_phongNH"
+- Name: setNhietDoNgungCapDich_phongNH
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "setNhietDoNgungCapDich_phongNH"
+- Name: alarm_nhapHang_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_nhapHang_quat"
+- Name: alarm_mayNen_bienTan
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_mayNen_bienTan"
+- Name: alarm_mayNen_bomDau
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_mayNen_bomDau"
+- Name: alarm_mayNen_cp4
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_mayNen_cp4"
+- Name: alarm_heThong
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_heThong"
+- Name: tagModbus
+  Type: MicroControllerTag
+  DataType: UInt32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "tagModbus"
+- Name: Modbus_TCP_Real
+  Type: MicroControllerTag
+  DataType: Float
+  ValueRank: OneDimension
+  ArrayDimensions: [1]
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Modbus_TCP_Real"
+- Name: U_V
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "U_V"
+- Name: V_W
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "V_W"
+- Name: W_U
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "W_U"
+- Name: kwh
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "kwh"
+- Name: HMI_xuatHang_capDich
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_xuatHang_capDich"
+- Name: HMI_xuatHang_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_xuatHang_quat"
+- Name: HMI_nhapHang_CapDich
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_nhapHang_CapDich"
+- Name: HMI_nhapHang_quat
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_nhapHang_quat"
+- Name: buNhietDo_BTA
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "buNhietDo_BTA"
+- Name: HMI_BTA_nhietDo
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_BTA_nhietDo"
+- Name: setNhietDoChoPhepBD
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "setNhietDoChoPhepBD"
+- Name: buNhietDo_KhoLanh
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "buNhietDo_KhoLanh"
+- Name: HMI_kho_nhietDo
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_kho_nhietDo"
+- Name: setNhietDoCapDich_kho
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "setNhietDoCapDich_kho"
+- Name: setNhietDoNgungCapDich_kho
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "setNhietDoNgungCapDich_kho"
+- Name: timeBaoLoi
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "timeBaoLoi"
+- Name: timeDelayBomDich
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "timeDelayBomDich"
+- Name: HMI_TinHieuBomDich
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_TinHieuBomDich"
+- Name: delay_tinhieubomdich
+  Type: MicroControllerTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "delay_tinhieubomdich"
+- Name: MayNen_N200
+  Type: tagMayNen
+  DataType: tagMayNen
+  Children:
+  - Name: SuctionPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.SuctionPressure"
+  - Name: Indicator
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.Indicator"
+  - Name: MotorCurrent
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.MotorCurrent"
+  - Name: Frequency
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.Frequency"
+  - Name: CutIn
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.CutIn"
+  - Name: CutOut
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.CutOut"
+  - Name: Setpoint
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.Setpoint"
+  - Name: SuctionSuperheat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.SuctionSuperheat"
+  - Name: DischargeSuperheat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.DischargeSuperheat"
+  - Name: IntermediateSuperheat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.IntermediateSuperheat"
+  - Name: Runtime
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.Runtime"
+  - Name: Timer
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.Timer"
+  - Name: DischargePressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.DischargePressure"
+  - Name: OilSupplyPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.OilSupplyPressure"
+  - Name: IntermediatePressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.IntermediatePressure"
+  - Name: FilterDiffPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.FilterDiffPressure"
+  - Name: SuctionTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.SuctionTemp"
+  - Name: DischargeTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.DischargeTemp"
+  - Name: OilSupplyTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.OilSupplyTemp"
+  - Name: IntermediateTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.IntermediateTemp"
+  - Name: CompressorStatus
+    Type: MicroControllerTag
+    DataType: Int16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.CompressorStatus"
+  - Name: MyProTouchMode
+    Type: MicroControllerTag
+    DataType: Int16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.MyProTouchMode"
+  - Name: OilDiffPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.OilDiffPressure"
+  - Name: AfterFillterPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.AfterFillterPressure"
+  - Name: CompressorAlarmState
+    Type: MicroControllerTag
+    DataType: Int16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MayNen_N200.CompressorAlarmState"
+- Name: _IO_X1_DI_00
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_00"
+- Name: _IO_X1_DI_01
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_01"
+- Name: _IO_X1_DI_02
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_02"
+- Name: _IO_X1_DI_03
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_03"
+- Name: _IO_X1_DI_04
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_04"
+- Name: _IO_X1_DI_05
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_05"
+- Name: _IO_X1_DI_06
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_06"
+- Name: _IO_X1_DI_07
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_07"
+- Name: _IO_X1_DI_08
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_08"
+- Name: _IO_X1_DI_09
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_09"
+- Name: _IO_X1_DI_10
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_10"
+- Name: _IO_X1_DI_11
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_11"
+- Name: _IO_X1_DI_12
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_12"
+- Name: _IO_X1_DI_13
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_13"
+- Name: _IO_X1_DI_14
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_14"
+- Name: _IO_X1_DI_15
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X1_DI_15"
+- Name: _IO_X2_DO_00
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_00"
+- Name: _IO_X2_DO_01
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_01"
+- Name: _IO_X2_DO_02
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_02"
+- Name: _IO_X2_DO_03
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_03"
+- Name: _IO_X2_DO_04
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_04"
+- Name: _IO_X2_DO_05
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_05"
+- Name: _IO_X2_DO_06
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_06"
+- Name: _IO_X2_DO_07
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_07"
+- Name: _IO_X2_DO_08
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_08"
+- Name: _IO_X2_DO_09
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_09"
+- Name: _IO_X2_DO_10
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_10"
+- Name: _IO_X2_DO_11
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_11"
+- Name: _IO_X2_DO_12
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_12"
+- Name: _IO_X2_DO_13
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_13"
+- Name: _IO_X2_DO_14
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_14"
+- Name: _IO_X2_DO_15
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_DO_15"
+- Name: _IO_X2_ST_00
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_00"
+- Name: _IO_X2_ST_01
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_01"
+- Name: _IO_X2_ST_02
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_02"
+- Name: _IO_X2_ST_03
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_03"
+- Name: _IO_X2_ST_04
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_04"
+- Name: _IO_X2_ST_05
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_05"
+- Name: _IO_X2_ST_06
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_06"
+- Name: _IO_X2_ST_07
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_07"
+- Name: _IO_X2_ST_08
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_08"
+- Name: _IO_X2_ST_09
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_09"
+- Name: _IO_X2_ST_10
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_10"
+- Name: _IO_X2_ST_11
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_11"
+- Name: _IO_X2_ST_12
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_12"
+- Name: _IO_X2_ST_13
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_13"
+- Name: _IO_X2_ST_14
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_14"
+- Name: _IO_X2_ST_15
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X2_ST_15"
+- Name: _IO_X3_AI_00
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X3_AI_00"
+- Name: _IO_X3_AI_01
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X3_AI_01"
+- Name: _IO_X3_AI_02
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X3_AI_02"
+- Name: _IO_X3_AI_03
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X3_AI_03"
+- Name: _IO_X3_ST_00
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X3_ST_00"
+- Name: _IO_X3_ST_01
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X3_ST_01"
+- Name: _IO_X3_ST_02
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X3_ST_02"
+- Name: _IO_X4_AI_00
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X4_AI_00"
+- Name: _IO_X4_AI_01
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X4_AI_01"
+- Name: _IO_X4_AI_02
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X4_AI_02"
+- Name: _IO_X4_AI_03
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X4_AI_03"
+- Name: _IO_X4_ST_00
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X4_ST_00"
+- Name: _IO_X4_ST_01
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X4_ST_01"
+- Name: _IO_X4_ST_02
+  Type: MicroControllerTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_X4_ST_02"
+- Name: _IO_P3_DO_00
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_P3_DO_00"
+- Name: _IO_P3_DO_01
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_P3_DO_01"
+- Name: _IO_P3_DO_02
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_P3_DO_02"
+- Name: _IO_P3_DO_03
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "_IO_P3_DO_03"
+- Name: alarm_BTA_matApBomDich2
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "alarm_BTA_matApBomDich2"
+- Name: BTA_Old
+  Type: MicroControllerTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "BTA_Old"

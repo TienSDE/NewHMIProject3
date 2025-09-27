@@ -1,0 +1,21 @@
+Name: TagImporter
+Type: MicroControllerTagImporter
+OwnerId: ns=2;g=ca8602736c0a1e38b16499e53b2d0dee
+Children:
+- Name: IgnoredPLCItems
+  Type: BaseDataVariableType
+  DataType: BaseDataType
+  ValueRank: OneDimension
+  ArrayDimensions: [0]
+- Name: IgnoredHMIItems
+  Type: BaseDataVariableType
+  DataType: NodeId
+  ValueRank: OneDimension
+  ArrayDimensions: [0]
+- Name: Mode
+  Type: BaseDataVariableType
+  DataType: FetchModes
+- Name: FilePath
+  Type: BaseDataVariableType
+  DataType: AbsoluteResourceUri
+  Value: "file:///C:/Users/Hieu/Documents/CCW/Project4/Project4.ccwsln"

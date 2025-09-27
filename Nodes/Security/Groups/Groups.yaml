@@ -1,0 +1,10 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: Admin
+  Id: g=185f9970c985a18412b8710baaabdd42
+  Type: GroupType
+- Name: Users
+  Id: g=1834b4221b1061b80f3f856acc062116
+  Type: GroupType

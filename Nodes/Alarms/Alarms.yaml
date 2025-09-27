@@ -1,0 +1,1296 @@
+Name: Alarms
+Id: g=3293e7cd8de0bb06cc725e017a984470
+Type: AlarmsCategoryFolder
+Children:
+- Name: ALARM Q1 DN
+  Id: g=ff391308d31bf39300a1d236d5ad3c3f
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=efb5b052f0896ff1746ae333c5b3eb35
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=821e4ad00b60c7e5efa57a3f583eeac3
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=f3a906f1642cf4584dfef2dd8169fbe4
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_danNgung_quat1"
+      Children:
+      - Name: Mode
+        Id: g=5003430ba0a9c1d86c5a0f3321e87522
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=8ed500812ac95b04244441e608d65d53
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=8af127976e26b0137961063615180727
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT 1 DÀN NGƯNG"}
+- Name: ALARM Q2 DN
+  Id: g=b9b27225f3fe1336a9869429f10c9877
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=f2edffed62ce48699db413274f234a47
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=b30db9e7c2ba78e32063662c76701a42
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=5f1a89ec3226bd819af2abcb4fcfaa3e
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_danNgung_quat2"
+      Children:
+      - Name: Mode
+        Id: g=6d1a64185b6db11d31b78334b721da9a
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=c3764e04ce8171b3ce91e37023336fe3
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=1f04144650d32224c32e0af7533105b1
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT 2 DÀN NGƯNG"}
+- Name: ALARM Q3 DN
+  Id: g=a76c4746ddd0d61b2a08f31c71184f51
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=b2212d0580b87b8f907008c2621bcf11
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=89d4824fdf05a6993a235f718650b541
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=81f4dfbf9da2e0e7996af12daedaad8e
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_danNgung_quat3"
+      Children:
+      - Name: Mode
+        Id: g=0b3154a99b76b6228870cec7386300d3
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=1ede09ff8414fc9b9d9a00d6f62393f6
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=25fcd9768d407a0588679f73f15dcc3f
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT 3 DÀN NGƯNG"}
+- Name: ALARM Q4 DN
+  Id: g=67c8ca2829e76045850687065c9475ca
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=df83f2677a99cb6f671bbe34958a2a24
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=d25d1952c4687f82f50194692d618d4d
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=62e25a17bafd1c2a001441dd1ee999a3
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_danNgung_quat4"
+      Children:
+      - Name: Mode
+        Id: g=1d9eb153b44e33a94875fbf01a76a87a
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=35d684025288655f6ce1b17957a02eca
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=7d0378de868807e8a29cda5bd0aadca7
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT 4 DÀN NGƯNG"}
+- Name: ALARM BƠM DN
+  Id: g=21728d785cdc18397cd70f679fdaa854
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=ffdcc930bb05ae9be5a2cf1cb6553123
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=d3ee98559a17cd41fa5820c2c7a49d96
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=c331a3406905501c85be461ce0e5abdd
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_danNgung_bom"
+      Children:
+      - Name: Mode
+        Id: g=44bf47b9ce1c5116ef5a4e04056af035
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=5fbfc0d7d34f48aa6ff12ac4913dd4ff
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=297524755c2c046a85024b475896771e
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI BƠM DÀN NGƯNG"}
+- Name: ALARM MẤT ÁP BƠM DN
+  Id: g=d3d69f2595147c58135c898db39b2f8c
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=e930f179bb9bc2f8e5451719c0b74e45
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=c812e7c9eed7ff80893884086faf10d9
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=802fd4e9b06639ed28ba8fa8c236fd57
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_danNgung_matApBom"
+      Children:
+      - Name: Mode
+        Id: g=5774284e73994eddc3e331f6b6658fda
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=ee27175d1ee6ce1574461e3bb6869879
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=ed80c70a00977fc3226f701c8875710b
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"MẤT ÁP BƠM DÀN NGƯNG"}
+- Name: ALARM PHAO CAO BTA
+  Id: g=a6e282c3ba001e4cef5c6764e7ac84c9
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=6bf2ec490c36f6163265f00749028884
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=95ca4414f3fb5e673818206b3ae2f4ba
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=f978afd6399dd403d023d5244ed83ae5
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_BTA_phaoCao"
+      Children:
+      - Name: Mode
+        Id: g=38cae4cb669afa9dfbeee52f77ea954d
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=8d1632ac3c68aece4cb42eb3800da24b
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=4b304a79c5f26738ee754d4cbc928745
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"PHAO CAO BÌNH THẤP ÁP"}
+- Name: ALARM BƠM DỊCH 1 BTA
+  Id: g=268e6979e8eaa93eadd26b4dcc3795c4
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=1f86b45e389ff4e3d6d11b44e6e55c57
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=3ede004487e594fcd4ae7042610e5d0f
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=297de763850b5a57468d98e4848c6668
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_BTA_bomDich1"
+      Children:
+      - Name: Mode
+        Id: g=8ba3e68b07bbec9c140e6db0f9abea72
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=979875f62f510847662be9eca590c9d0
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=68bd47566b57cde1e0558b1ad802cf65
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI BƠM DỊCH 1 BÌNH THẤP ÁP"}
+- Name: ALARM BƠM DỊCH 2 BTA
+  Id: g=ec38fa798211a007be21f6edb5a9a765
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=85c80f49d6beb68c1f5cb208c51ad850
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=c4b02f12c81310131f30fb16f3c15902
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=9c9187f223371c5ef2e9a5ff7a760084
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_BTA_bomDich2"
+      Children:
+      - Name: Mode
+        Id: g=1818931c9a21bc94634ed035db306125
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=533565f0a5a5a41dc0e33078a5a71ba4
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=f143bad1d70a90f49416bf8cb14b0be0
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI BƠM DỊCH 2 BÌNH THẤP ÁP"}
+- Name: ALARM MẤT ÁP BƠM DỊCH BTA
+  Id: g=8391e6491fcb013f826755a77660a7c6
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=1fc300a6fb7c4c2a2143265427a47146
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=5f5b810fc62be593179d035988ca49f7
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=b890534b1c3b32a87a6ce02ee20a9e15
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_BTA_matApBomDich"
+      Children:
+      - Name: Mode
+        Id: g=a64d0cbd17689f891638ecc47b6067ce
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=012a56d29828116f3c6b6cbdeee3850f
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=5428347f25346120e9fa6e48fd898d52
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"MẤT ÁP BƠM DỊCH BÌNH THẤP ÁP"}
+- Name: ALARM QUẠT DL1
+  Id: g=b26d5807e284e9fecea4dfb67c6691b3
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=912f51b0d1fd1eb3852debf0e872ca67
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=701604f8acdd8a941d526ed1dc2c027b
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=2278f06c68643badbd8b3623206fc0eb
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_kho_dl1"
+      Children:
+      - Name: Mode
+        Id: g=c02c67e614a015dde020e088b2d636be
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=add2f78bc8b1f4e591048c8554744530
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=5eb35dc5edf99b6590211a415577ae27
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT DÀN LẠNH 1"}
+- Name: ALARM QUẠT DL2
+  Id: g=74e3b2aa560d9f76d3573d5d0c8da91a
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=764d78b3980795aca01e79a760897534
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=0bf78932274023f7c6f7650221f8dac8
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=8544be87905690cdb12ccf0d4f77eac2
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_kho_dl2"
+      Children:
+      - Name: Mode
+        Id: g=8e0895db58aa8863e057baa44921e6e9
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=75472e64079e0de163a84bbd2e2484ef
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=fd48f4e9ff41fabc519616453bb45cc3
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT DÀN LẠNH 2"}
+- Name: ALARM QUẠT DL3
+  Id: g=7a66b178055b61798c32a01f28f80ff8
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=c2e6c0164b45e3d3846684831ff11c88
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=076b8d76b8511c816806b5200ce7b323
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=a182439bf3a6253677e98ddd362779d3
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_kho_dl3"
+      Children:
+      - Name: Mode
+        Id: g=7a1f1efcee584bc49ca2a4b9d1e6af2a
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=800a46d016c43cd35f287f3a9809b672
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=4d083fbb5f1ea940a003c12d145137f8
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT DÀN LẠNH 3"}
+- Name: ALARM QUẠT DL4
+  Id: g=4f3780fd99844ef8edc5eee156dae322
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=a6c24fde412b4422bf41ef786d02ccb6
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=fbd3e2f357f4383ed0c3dcc05f119539
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=75cd34f223b6e8526d4bbdde6d2a3695
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_kho_dl4"
+      Children:
+      - Name: Mode
+        Id: g=d3eb006dd868c94948612a6e87e72983
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=87b59bc9b0ce2c083dfa0dbdc9b1ec48
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=513b1f6739571b5736233917c274be2a
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT DL4"}
+- Name: ALARM QUẠT PXH
+  Id: g=6c7b1658e8a8f425e9bec66b19d29d89
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=599822fed71cc624c9c25d636a503687
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=42ab614c24708997bba9668be9b146e9
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=de717322538bda15ef5142753810bf75
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_xuatHang_quat"
+      Children:
+      - Name: Mode
+        Id: g=c901dd9ac6353aaa9f2eecb4fcb103c8
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=40a896d420a06a06eb410751267afce1
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=efb35a66c69936eb1dda177201efd3ba
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT PHÒNG XUẤT HÀNG"}
+- Name: ALARM QUẠT PNH
+  Id: g=e52f1adf750998f59672923b189fc8b0
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=c67328e86c598bb03612bf1c9347d517
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=05adafe6c3e5d51831805666d2957d5e
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=7361ac9395fdf2f0d4b09409cb15f847
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_nhapHang_quat"
+      Children:
+      - Name: Mode
+        Id: g=ee780995aa08b335eed6f072c72f7275
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=2989fadb80fad803d7d76111645d27cb
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=b0ce81192ee57a4f1fcb2cba1f04d136
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI QUẠT PHÒNG NHẬP HÀNG"}
+- Name: ALARM BIẾN TẦN
+  Id: g=b04058b369b6838abcc4a2322f188988
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=f6aedee40cef78a60821af5e42fac2aa
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=57bcb894e1c54ae7acd94f026b795b38
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=b2d78c71992ca938eb9438533abec900
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_mayNen_bienTan"
+      Children:
+      - Name: Mode
+        Id: g=5c00c8aa276a11af10b11c48618a7c00
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=919d757a40800fec1fc75c6d4667f0b6
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=081598d709dc286b187f0ec6fbc65aa9
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"LỖI BIẾN TẦN MÁY NÉN"}
+- Name: ALARM BƠM DẦU
+  Id: g=59e2ae088bccd01020fcb4b3c73e9f4e
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=f3860feaf7dbb0e6991e99fbfe4598fb
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=1f151282152efe74941d1b9c382ae578
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=f3b165dfc1a6417ea5f4438c9dfd82df
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_mayNen_bomDau"
+      Children:
+      - Name: Mode
+        Id: g=232564b36b529d0c734072f26501e0b7
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=94fc0815bff3af360737dc8fce59e13f
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=9f187fe9b80aa586a743110236c5df80
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"QUÁ TẢI BƠM DẦU MÁY NÉN"}
+- Name: ALARM CP4
+  Id: g=775b6c10d57622d5a1cef60f444a98ed
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=e2e9d7993e112c11879414b7ee2d1e2b
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=534bff8c36bb15aa0f3c68e32e06f1d9
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=2da812a7db02e4986aa1fa6325810b95
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/MicroControllerDriver1/MicroControllerStation1/Tags/alarm_mayNen_cp4"
+      Children:
+      - Name: Mode
+        Id: g=ed0b3d5fb6a95250fdd60310f713e400
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=5e392bcc3a853a94b7aec148c08bece5
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=23;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=23;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=aac75a5a2bd13b7ebab4dc27b051ee89
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"LỖI MÁY NÉN CP4"}

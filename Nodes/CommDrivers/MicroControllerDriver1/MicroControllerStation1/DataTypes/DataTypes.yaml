@@ -1,0 +1,352 @@
+Name: DataTypes
+Type: FolderType
+Children:
+- Class: DataType
+  Name: tagDanLanh
+  Id: g=e723d94c9f93db874e86bafb64dd58ae
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "tagDanLanh",
+    "DataType": {
+     "IdType": 2,
+     "Id": "e723d94c9f93db874e86bafb64dd58ae",
+     "Namespace": 18
+    },
+    "Fields": [{
+      "Name": "buttonAuto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "phutXaDa",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "gio1",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "gio2",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "gio3",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "gio4",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "gio5",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "manICLX",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "manCapDich",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "manQuat",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "manXaDa",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "buNhietDo",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"tagDanLanh"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: tagKho
+  Id: g=eafa8ae5f02e8c58132d98785c00f3e3
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "tagKho",
+    "DataType": {
+     "IdType": 2,
+     "Id": "eafa8ae5f02e8c58132d98785c00f3e3",
+     "Namespace": 18
+    },
+    "Fields": [{
+      "Name": "delayOffICLX",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "delayOffQuat",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "delayOnXaDa",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "thoiGianXaDa",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "nhietDoDLOffXaDa",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "delayOnICLX",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "delayOnCD",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "delayOnQuat",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "nhietDoDLOnQuat",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"tagKho"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: tagMayNen
+  Id: g=3c0538b76ee7a9c53ef99dd0376d9018
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "tagMayNen",
+    "DataType": {
+     "IdType": 2,
+     "Id": "3c0538b76ee7a9c53ef99dd0376d9018",
+     "Namespace": 18
+    },
+    "Fields": [{
+      "Name": "SuctionPressure",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Indicator",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "MotorCurrent",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Frequency",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CutIn",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CutOut",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Setpoint",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "SuctionSuperheat",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DischargeSuperheat",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "IntermediateSuperheat",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Runtime",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Timer",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DischargePressure",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "OilSupplyPressure",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "IntermediatePressure",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "FilterDiffPressure",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "SuctionTemp",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "DischargeTemp",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "OilSupplyTemp",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "IntermediateTemp",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CompressorStatus",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "MyProTouchMode",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "OilDiffPressure",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "AfterFillterPressure",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "CompressorAlarmState",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"tagMayNen"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: RTC
+  Id: g=37937fe5c760184758df6e67f50827a4
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "RTC",
+    "DataType": {
+     "IdType": 2,
+     "Id": "37937fe5c760184758df6e67f50827a4",
+     "Namespace": 18
+    },
+    "Fields": [{
+      "Name": "Year",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Month",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Day",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Hours",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Minutes",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "Seconds",
+      "DataType": {
+       "Id": 5
+      }
+     },{
+      "Name": "DayOfWeek",
+      "DataType": {
+       "Id": 5
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"RTC"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding

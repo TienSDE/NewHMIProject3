@@ -1,0 +1,451 @@
+Name: VariableTypes
+Type: FolderType
+Children:
+- Name: tagDanLanh
+  Id: g=5fdf2a7b3ac40d21c8db626b3acbdd1d
+  Supertype: TagStructure
+  DataType: tagDanLanh
+  ValueRank: Any
+  Children:
+  - Name: buttonAuto
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "buttonAuto"
+  - Name: phutXaDa
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "phutXaDa"
+  - Name: gio1
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "gio1"
+  - Name: gio2
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "gio2"
+  - Name: gio3
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "gio3"
+  - Name: gio4
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "gio4"
+  - Name: gio5
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "gio5"
+  - Name: manICLX
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "manICLX"
+  - Name: manCapDich
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "manCapDich"
+  - Name: manQuat
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "manQuat"
+  - Name: manXaDa
+    Type: MicroControllerTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "manXaDa"
+  - Name: buNhietDo
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "buNhietDo"
+- Name: tagKho
+  Id: g=78547dfc873eac62085dadb4bf21fa97
+  Supertype: TagStructure
+  DataType: tagKho
+  ValueRank: Any
+  Children:
+  - Name: delayOffICLX
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "delayOffICLX"
+  - Name: delayOffQuat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "delayOffQuat"
+  - Name: delayOnXaDa
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "delayOnXaDa"
+  - Name: thoiGianXaDa
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "thoiGianXaDa"
+  - Name: nhietDoDLOffXaDa
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "nhietDoDLOffXaDa"
+  - Name: delayOnICLX
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "delayOnICLX"
+  - Name: delayOnCD
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "delayOnCD"
+  - Name: delayOnQuat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "delayOnQuat"
+  - Name: nhietDoDLOnQuat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "nhietDoDLOnQuat"
+- Name: tagMayNen
+  Id: g=14a3852bbc2e1adf18f2926c09a110e2
+  Supertype: TagStructure
+  DataType: tagMayNen
+  ValueRank: Any
+  Children:
+  - Name: SuctionPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "SuctionPressure"
+  - Name: Indicator
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Indicator"
+  - Name: MotorCurrent
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MotorCurrent"
+  - Name: Frequency
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Frequency"
+  - Name: CutIn
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "CutIn"
+  - Name: CutOut
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "CutOut"
+  - Name: Setpoint
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Setpoint"
+  - Name: SuctionSuperheat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "SuctionSuperheat"
+  - Name: DischargeSuperheat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "DischargeSuperheat"
+  - Name: IntermediateSuperheat
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "IntermediateSuperheat"
+  - Name: Runtime
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Runtime"
+  - Name: Timer
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Timer"
+  - Name: DischargePressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "DischargePressure"
+  - Name: OilSupplyPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "OilSupplyPressure"
+  - Name: IntermediatePressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "IntermediatePressure"
+  - Name: FilterDiffPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "FilterDiffPressure"
+  - Name: SuctionTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "SuctionTemp"
+  - Name: DischargeTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "DischargeTemp"
+  - Name: OilSupplyTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "OilSupplyTemp"
+  - Name: IntermediateTemp
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "IntermediateTemp"
+  - Name: CompressorStatus
+    Type: MicroControllerTag
+    DataType: Int16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "CompressorStatus"
+  - Name: MyProTouchMode
+    Type: MicroControllerTag
+    DataType: Int16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "MyProTouchMode"
+  - Name: OilDiffPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "OilDiffPressure"
+  - Name: AfterFillterPressure
+    Type: MicroControllerTag
+    DataType: Float
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "AfterFillterPressure"
+  - Name: CompressorAlarmState
+    Type: MicroControllerTag
+    DataType: Int16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "CompressorAlarmState"
+- Name: RTC
+  Id: g=a3c2b3934bcf5816c3ccb6a769c83bc0
+  Supertype: TagStructure
+  DataType: RTC
+  ValueRank: Any
+  Children:
+  - Name: Year
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Year"
+  - Name: Month
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Month"
+  - Name: Day
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Day"
+  - Name: Hours
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Hours"
+  - Name: Minutes
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Minutes"
+  - Name: Seconds
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Seconds"
+  - Name: DayOfWeek
+    Type: MicroControllerTag
+    DataType: UInt16
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "DayOfWeek"
